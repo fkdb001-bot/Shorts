@@ -11,6 +11,18 @@
 
 #2027년달라지는것 #최저임금 #고용보험 #새해 #쇼츠
 
+## 2026-12-31/shorts_10_jamjaneun.mp4
+제목: 잠자는 돈 15조, 내 것도 있을까? TOP3
+설명:
+은행과 보험사에서 찾아가지 않은 돈이 15조 7천억 원. 종류별 순위와 무료로 찾는 방법을 정리했어요.
+
+자료: 금융위원회, 금융감독원 (2025년 말 기준, 한국아이닷컴 보도 참고)
+조회는 금융감독원 파인(fine.fss.or.kr)에서 무료로 할 수 있어요. 문자로 온 링크는 누르지 말고 주소를 직접 입력하세요. 음성은 AI로 제작했습니다.
+
+영상: kaboompics (Pexels, https://www.pexels.com/video/a-woman-worries-in-money-budgeting-5981723/), Intel IoT DevKit sample-videos (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/), 자르고 편집함
+
+#휴면예금 #숨은돈찾기 #숨은보험금 #생활정보 #쇼츠
+
 ## 2026-12-30/shorts_7_dongpa.mp4
 제목: 수도 졸졸 틀기, 다들 대충 하다 터집니다
 설명:
